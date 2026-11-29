@@ -9,6 +9,19 @@
     "geom:bbox":"-12.13441,10.66606,-12.13441,10.66606",
     "geom:latitude":10.66606,
     "geom:longitude":-12.13441,
+    "gn:admin1_code":"M",
+    "gn:admin2_code":"23",
+    "gn:asciiname":"Pettel",
+    "gn:country_code":"GN",
+    "gn:dem":748,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12129650,
+    "gn:latitude":10.66606,
+    "gn:longitude":-12.13441,
+    "gn:modification_date":"2020-03-10",
+    "gn:name":"Pettel",
+    "gn:timezone":"Africa/Conakry",
     "iso:country":"GN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421188475 (Mamou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12129650: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12129650"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028203,
-    "wof:lastmodified":1795735154,
+    "wof:lastmodified":1795932542,
     "wof:name":"Pettel",
     "wof:parent_id":421188475,
     "wof:placetype":"locality",

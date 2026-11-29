@@ -9,6 +9,19 @@
     "geom:bbox":"-10.04221,11.76601,-10.04221,11.76601",
     "geom:latitude":11.76601,
     "geom:longitude":-10.04221,
+    "gn:admin1_code":"K",
+    "gn:admin2_code":"39",
+    "gn:asciiname":"Carrefour",
+    "gn:country_code":"GN",
+    "gn:dem":464,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12750025,
+    "gn:latitude":11.76601,
+    "gn:longitude":-10.04221,
+    "gn:modification_date":"2024-03-27",
+    "gn:name":"Carrefour",
+    "gn:timezone":"Africa/Conakry",
     "iso:country":"GN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421198017 (Siguiri), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12750025: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12750025"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028212,
-    "wof:lastmodified":1795735154,
+    "wof:lastmodified":1795932542,
     "wof:name":"Carrefour",
     "wof:parent_id":421198017,
     "wof:placetype":"locality",

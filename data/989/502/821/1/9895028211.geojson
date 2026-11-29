@@ -9,6 +9,19 @@
     "geom:bbox":"-10.11993,11.76055,-10.11993,11.76055",
     "geom:latitude":11.76055,
     "geom:longitude":-10.11993,
+    "gn:admin1_code":"K",
+    "gn:admin2_code":"39",
+    "gn:asciiname":"Tombani brela",
+    "gn:country_code":"GN",
+    "gn:dem":451,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12746583,
+    "gn:latitude":11.76055,
+    "gn:longitude":-10.11993,
+    "gn:modification_date":"2024-02-20",
+    "gn:name":"Tombani brela",
+    "gn:timezone":"Africa/Conakry",
     "iso:country":"GN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421198017 (Siguiri), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12746583: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12746583"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028211,
-    "wof:lastmodified":1795735154,
+    "wof:lastmodified":1795932542,
     "wof:name":"Tombani brela",
     "wof:parent_id":421198017,
     "wof:placetype":"locality",

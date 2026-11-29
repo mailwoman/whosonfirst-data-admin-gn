@@ -9,6 +9,19 @@
     "geom:bbox":"-12.16835,10.72185,-12.16835,10.72185",
     "geom:latitude":10.72185,
     "geom:longitude":-12.16835,
+    "gn:admin1_code":"M",
+    "gn:admin2_code":"06",
+    "gn:asciiname":"Banga",
+    "gn:country_code":"GN",
+    "gn:dem":1124,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12129659,
+    "gn:latitude":10.72185,
+    "gn:longitude":-12.16835,
+    "gn:modification_date":"2020-03-10",
+    "gn:name":"Banga",
+    "gn:timezone":"Africa/Conakry",
     "iso:country":"GN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421188475 (Mamou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12129659: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12129659"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028209,
-    "wof:lastmodified":1795735154,
+    "wof:lastmodified":1795932542,
     "wof:name":"Banga",
     "wof:parent_id":421188475,
     "wof:placetype":"locality",
