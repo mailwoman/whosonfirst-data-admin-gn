@@ -9,6 +9,19 @@
     "geom:bbox":"-12.12881,10.64866,-12.12881,10.64866",
     "geom:latitude":10.64866,
     "geom:longitude":-12.12881,
+    "gn:admin1_code":"M",
+    "gn:admin2_code":"23",
+    "gn:asciiname":"Boussoura",
+    "gn:country_code":"GN",
+    "gn:dem":773,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12129645,
+    "gn:latitude":10.64866,
+    "gn:longitude":-12.12881,
+    "gn:modification_date":"2020-03-09",
+    "gn:name":"Boussoura",
+    "gn:timezone":"Africa/Conakry",
     "iso:country":"GN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421188475 (Mamou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12129645: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12129645"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028198,
-    "wof:lastmodified":1795735154,
+    "wof:lastmodified":1795932542,
     "wof:name":"Boussoura",
     "wof:parent_id":421188475,
     "wof:placetype":"locality",

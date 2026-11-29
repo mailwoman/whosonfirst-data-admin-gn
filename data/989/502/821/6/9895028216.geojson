@@ -9,6 +9,19 @@
     "geom:bbox":"-10.24058,11.71933,-10.24058,11.71933",
     "geom:latitude":11.71933,
     "geom:longitude":-10.24058,
+    "gn:admin1_code":"F",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Penlogare",
+    "gn:country_code":"GN",
+    "gn:dem":444,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12750029,
+    "gn:latitude":11.71933,
+    "gn:longitude":-10.24058,
+    "gn:modification_date":"2024-03-27",
+    "gn:name":"Penlogare",
+    "gn:timezone":"Africa/Conakry",
     "iso:country":"GN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421198015 (Dinguiraye), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12750029: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12750029"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895028216,
-    "wof:lastmodified":1795735154,
+    "wof:lastmodified":1795932542,
     "wof:name":"Penlogare",
     "wof:parent_id":421198015,
     "wof:placetype":"locality",

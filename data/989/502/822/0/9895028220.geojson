@@ -9,7 +9,20 @@
     "geom:bbox":"-11.17752,10.58906,-11.17752,10.58906",
     "geom:latitude":10.58906,
     "geom:longitude":-11.17752,
+    "gn:admin1_code":"F",
+    "gn:admin2_code":"05",
+    "gn:asciiname":"Dogomet",
+    "gn:country_code":"GN",
+    "gn:dem":624,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562531,
+    "gn:latitude":10.58906,
+    "gn:longitude":-11.17752,
+    "gn:modification_date":"2026-01-19",
+    "gn:name":"Dogomet",
     "gn:population":27748,
+    "gn:timezone":"Africa/Conakry",
     "iso:country":"GN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890420101 (Dabola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562531: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562531"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895028220,
-    "wof:lastmodified":1795735154,
+    "wof:lastmodified":1795932542,
     "wof:name":"Dogomet",
     "wof:parent_id":890420101,
     "wof:placetype":"locality",
